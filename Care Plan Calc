@@ -480,4 +480,3 @@ function ValidationRow({ label, value, suffix = "", digits = 0, tone = "default"
     </div>
   );
 }
-# CARE-Plan-Calculator
